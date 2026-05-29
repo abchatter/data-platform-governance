@@ -1,0 +1,23 @@
+# Dependencies
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+.env.local
+*.env
